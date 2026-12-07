@@ -1,0 +1,76 @@
+{
+  "login": "SavageVoid",
+  "name": "Ayaan Vashu",
+  "tagline": "Data and ML engineering: retrieval pipelines, scientific ML, drone ground-station software",
+  "links": {
+    "github": "https://github.com/SavageVoid",
+    "linkedin": "",
+    "email": "",
+    "website": ""
+  },
+  "about": [
+    "I build data and ML systems and the software around them: retrieval pipelines that run unattended, tooling that turns simulation runs into training data for scientific ML, and the ground-station side of a drone that searches GPS-denied indoor spaces.",
+    "Previously a Research Intern in Scientific ML at IIT Delhi, working on physics-guided surrogate models for the modal analysis of mechanical systems."
+  ],
+  "currently": [
+    {
+      "repo": "airmouse-triview",
+      "text": "Communications and ground station for the Air Mouse entry in Nidar 26-27: RGB, depth and a live 2D lidar map from a Jetson Orin Nano to one dashboard."
+    },
+    {
+      "repo": "paperScout",
+      "text": "DocPulse, an arXiv pipeline with bronze, silver and gold layers, incremental embeddings and measured retrieval."
+    }
+  ],
+  "projects": [
+    {
+      "repo": "paperScout",
+      "title": "paperScout / DocPulse",
+      "desc": "arXiv paper search that runs itself. Daily ingest through bronze, silver and gold layers, incremental embeddings, three retrieval modes.",
+      "tags": ["Airflow", "pgvector", "FastAPI", "dbt", "Docker"],
+      "fact": "23,161 papers / 496 tests / 92.3% of re-embeds skipped"
+    },
+    {
+      "repo": "airmouse-triview",
+      "title": "airmouse-triview",
+      "desc": "RGB video, depth heat-map and a live 2D lidar map from a drone to one ground-station dashboard, over an offline Wi-Fi link.",
+      "tags": ["Python", "GStreamer", "OpenCV", "RealSense", "Jetson"],
+      "fact": "Both streams at 15 fps with SLAM running / v1 to v4"
+    },
+    {
+      "repo": "Solidworks_Automation",
+      "title": "Solidworks_Automation",
+      "desc": "Automated SolidWorks frequency studies that export eigenvalues, natural frequencies, mass participation and mesh data for ML surrogate models.",
+      "tags": ["Python", "SolidWorks API", "FEA", "Surrogates"],
+      "fact": "Dataset generator for scientific ML"
+    },
+    {
+      "repo": "RagBased_DocQnA",
+      "title": "RagBased_DocQnA",
+      "desc": "Natural-language Q&A over PDF, DOCX, TXT and MD files with local embeddings and vector search.",
+      "tags": ["Streamlit", "Sentence-Transformers", "ChromaDB", "Groq"],
+      "fact": "Llama 3.3 via Groq for inference"
+    },
+    {
+      "repo": "Nhai-Hackathon",
+      "title": "Nhai-Hackathon",
+      "desc": "Offline-first biometric verification with facial recognition and liveness detection, built for Datalake 3.0.",
+      "tags": ["React Native", "TypeScript", "TFLite"],
+      "fact": "On-device inference, no network required"
+    },
+    {
+      "repo": "TouchscreenToggle",
+      "title": "TouchscreenToggle",
+      "desc": "Lightweight Windows utility that turns the touchscreen on or off with any key combination.",
+      "tags": ["AutoHotkey", "Windows"],
+      "fact": "MIT licensed"
+    }
+  ],
+  "stack": [
+    {"group": "ML and scientific ML", "items": ["PyTorch", "TensorFlow / Keras", "PyTorch Geometric", "Hugging Face", "TFLite", "NumPy"]},
+    {"group": "Data and retrieval", "items": ["PostgreSQL", "pgvector", "Airflow", "dbt", "ChromaDB", "FastAPI"]},
+    {"group": "Robotics and vision", "items": ["Jetson Orin Nano", "RealSense", "RPLIDAR", "GStreamer", "OpenCV"]},
+    {"group": "Apps and tools", "items": ["React Native", "MERN", "C# / .NET", "AutoHotkey", "Docker", "SolidWorks API"]}
+  ],
+  "skillicons": "py,pytorch,tensorflow,opencv,postgres,fastapi,docker,linux,ts,js,react,nodejs,mongodb,cs,git,githubactions"
+}

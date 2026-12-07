@@ -1,0 +1,41 @@
+{
+  "seed": true,
+  "updated": "2026-12-10T09:00:00Z",
+  "followers": 5,
+  "public_repos": 15,
+  "stars": 4,
+  "pull_requests": 1,
+  "commits_12mo": 97,
+  "contributions_year": 143,
+  "best_streak": 6,
+  "current_streak": 1,
+  "days": {
+    "2026-12-09": 5,
+    "2026-12-06": 6,
+    "2026-11-17": 1,
+    "2026-10-29": 3
+  },
+  "repo_stars": {
+    "TouchscreenToggle": 4
+  },
+  "languages": [
+    ["Jupyter Notebook", "#DA5B0B", 3],
+    ["Python", "#3572A5", 3],
+    ["JavaScript", "#f1e05a", 3],
+    ["TypeScript", "#3178c6", 1],
+    ["C#", "#178600", 1],
+    ["HTML", "#e34c26", 1],
+    ["AutoHotkey", "#6594b9", 1]
+  ],
+  "recent_commits": [
+    ["airmouse-triview", "v4: heat map switch from the GCS, layout reuse"],
+    ["airmouse-triview", "Add README, dashboard screenshot and maze navigation research"],
+    ["airmouse-triview", "Add v3: live 2D lidar map"],
+    ["airmouse-triview", "Add v2: heat-map prompt, health channel and dashboard"],
+    ["airmouse-triview", "Add v1: RGB and depth heat-map video link"],
+    ["paperScout", "docs(readme): Mermaid visuals - paper lifecycle, weekly corpus growth"],
+    ["paperScout", "feat(gold): trending terms by log-odds z on comparable 14-day windows"],
+    ["paperScout", "feat(eval): graded pool covers the 100 P2-5 queries"]
+  ],
+  "now_repo": "airmouse-triview"
+}
