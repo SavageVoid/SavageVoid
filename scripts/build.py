@@ -567,8 +567,8 @@ def readme(btns):
     L.append(f"<p>{pic('stack', 'Tech stack by area')}</p>")
     L.append("")
     L.append('<p align="center">')
-    L.append(f'  <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i={p["skillicons"]}&perline=16&theme=dark">'
-             f'<img src="https://skillicons.dev/icons?i={p["skillicons"]}&perline=16&theme=light" alt="Python, PyTorch, TensorFlow, OpenCV, PostgreSQL, FastAPI, Docker, Linux, TypeScript, JavaScript, React, Node.js, MongoDB, C#, Git, GitHub Actions" width="100%"></picture>')
+    L.append(f'  <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i={p["skillicons"].replace(",", "%2C")}&perline=16&theme=dark">'
+             f'<img src="https://skillicons.dev/icons?i={p["skillicons"].replace(",", "%2C")}&perline=16&theme=light" alt="Python, PyTorch, TensorFlow, OpenCV, PostgreSQL, FastAPI, Docker, Linux, TypeScript, JavaScript, React, Node.js, MongoDB, C#, Git, GitHub Actions" width="100%"></picture>')
     L.append("</p>")
     L.append("")
     L.append(f"<p>{pic('sec-activity', 'Activity')}</p>")
