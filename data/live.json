@@ -1,41 +1,148 @@
 {
-  "seed": true,
-  "updated": "2026-12-10T09:00:00Z",
+  "seed": false,
+  "updated": "2026-12-09T23:47:04Z",
   "followers": 5,
-  "public_repos": 15,
+  "public_repos": 16,
   "stars": 4,
   "pull_requests": 1,
-  "commits_12mo": 97,
-  "contributions_year": 143,
-  "best_streak": 6,
-  "current_streak": 1,
+  "commits_12mo": 98,
+  "contributions_year": 140,
+  "best_streak": 5,
+  "current_streak": 3,
   "days": {
-    "2026-12-09": 5,
-    "2026-12-06": 6,
+    "2025-12-29": 2,
+    "2025-12-30": 3,
+    "2026-02-04": 2,
+    "2026-02-11": 1,
+    "2026-02-18": 1,
+    "2026-03-12": 2,
+    "2026-03-18": 2,
+    "2026-03-25": 1,
+    "2026-04-23": 8,
+    "2026-04-29": 2,
+    "2026-05-03": 5,
+    "2026-05-04": 1,
+    "2026-05-09": 3,
+    "2026-05-10": 4,
+    "2026-05-11": 5,
+    "2026-05-12": 10,
+    "2026-05-13": 7,
+    "2026-05-17": 5,
+    "2026-05-18": 8,
+    "2026-05-19": 6,
+    "2026-05-31": 4,
+    "2026-06-05": 7,
+    "2026-06-06": 1,
+    "2026-07-02": 6,
+    "2026-07-06": 1,
+    "2026-09-02": 1,
+    "2026-10-29": 1,
+    "2026-10-30": 5,
+    "2026-11-01": 1,
+    "2026-11-02": 8,
+    "2026-11-04": 4,
+    "2026-11-07": 3,
+    "2026-11-08": 2,
+    "2026-11-10": 9,
     "2026-11-17": 1,
-    "2026-10-29": 3
+    "2026-11-18": 3,
+    "2026-11-22": 3,
+    "2026-12-07": 1,
+    "2026-12-08": 1,
+    "2026-12-09": 5
   },
   "repo_stars": {
-    "TouchscreenToggle": 4
+    "airmouse-triview": 0,
+    "paperScout": 0,
+    "dockerContainer": 0,
+    "Crop-Yield-Prediction": 0,
+    "Solidworks_Automation": 0,
+    "Nhai-Hackathon": 0,
+    "DL-blueprints": 0,
+    "RagBased_DocQnA": 0,
+    "AiAnalytics": 0,
+    "VolumeMixerPro": 0,
+    "patientmanagement": 0,
+    "TouchscreenToggle": 4,
+    "lost-found-management-Sys": 0,
+    "Library_Management": 0,
+    "PrimeNumberChecker": 0
   },
   "languages": [
-    ["Jupyter Notebook", "#DA5B0B", 3],
-    ["Python", "#3572A5", 3],
-    ["JavaScript", "#f1e05a", 3],
-    ["TypeScript", "#3178c6", 1],
-    ["C#", "#178600", 1],
-    ["HTML", "#e34c26", 1],
-    ["AutoHotkey", "#6594b9", 1]
+    [
+      "Jupyter Notebook",
+      "#DA5B0B",
+      7239192
+    ],
+    [
+      "Python",
+      "#3572A5",
+      1123625
+    ],
+    [
+      "JavaScript",
+      "#f1e05a",
+      126396
+    ],
+    [
+      "C#",
+      "#7355dd",
+      51894
+    ],
+    [
+      "Shell",
+      "#89e051",
+      47801
+    ],
+    [
+      "CSS",
+      "#663399",
+      26592
+    ],
+    [
+      "Makefile",
+      "#427819",
+      13543
+    ],
+    [
+      "HTML",
+      "#e34c26",
+      8110
+    ]
   ],
   "recent_commits": [
-    ["airmouse-triview", "v4: heat map switch from the GCS, layout reuse"],
-    ["airmouse-triview", "Add README, dashboard screenshot and maze navigation research"],
-    ["airmouse-triview", "Add v3: live 2D lidar map"],
-    ["airmouse-triview", "Add v2: heat-map prompt, health channel and dashboard"],
-    ["airmouse-triview", "Add v1: RGB and depth heat-map video link"],
-    ["paperScout", "docs(readme): Mermaid visuals - paper lifecycle, weekly corpus growth"],
-    ["paperScout", "feat(gold): trending terms by log-odds z on comparable 14-day windows"],
-    ["paperScout", "feat(eval): graded pool covers the 100 P2-5 queries"]
+    [
+      "airmouse-triview",
+      "v4: heat map switch from the GCS, layout reuse"
+    ],
+    [
+      "airmouse-triview",
+      "Add README, dashboard screenshot and maze navigation research"
+    ],
+    [
+      "airmouse-triview",
+      "Add v3: live 2D lidar map"
+    ],
+    [
+      "airmouse-triview",
+      "Add v2: heat-map prompt, health channel and dashboard"
+    ],
+    [
+      "paperScout",
+      "docs(readme): Mermaid visuals - paper lifecycle, weekly corpus growth\u2026"
+    ],
+    [
+      "paperScout",
+      "docs: gold layer - rebuilt by scripts/gold_build.sh, trending terms w\u2026"
+    ],
+    [
+      "paperScout",
+      "feat(gold): trending terms by log-odds z on comparable 14-day windows\u2026"
+    ],
+    [
+      "paperScout",
+      "feat(eval): graded pool covers the 100 P2-5 queries (130 total, provi\u2026"
+    ]
   ],
   "now_repo": "airmouse-triview"
 }
