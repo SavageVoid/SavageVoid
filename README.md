@@ -34,7 +34,7 @@ Previously a Research Intern in Scientific ML at IIT Delhi, working on physics-g
 <p><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg"><img src="./assets/stack-light.svg" alt="Tech stack by area" width="100%"></picture></p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,pytorch,tensorflow,opencv,postgres,fastapi,docker,linux,ts,js,react,nodejs,mongodb,cs,git,githubactions&perline=16&theme=dark"><img src="https://skillicons.dev/icons?i=py,pytorch,tensorflow,opencv,postgres,fastapi,docker,linux,ts,js,react,nodejs,mongodb,cs,git,githubactions&perline=16&theme=light" alt="Python, PyTorch, TensorFlow, OpenCV, PostgreSQL, FastAPI, Docker, Linux, TypeScript, JavaScript, React, Node.js, MongoDB, C#, Git, GitHub Actions" width="100%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py%2Cpytorch%2Ctensorflow%2Copencv%2Cpostgres%2Cfastapi%2Cdocker%2Clinux%2Cts%2Cjs%2Creact%2Cnodejs%2Cmongodb%2Ccs%2Cgit%2Cgithubactions&perline=16&theme=dark"><img src="https://skillicons.dev/icons?i=py%2Cpytorch%2Ctensorflow%2Copencv%2Cpostgres%2Cfastapi%2Cdocker%2Clinux%2Cts%2Cjs%2Creact%2Cnodejs%2Cmongodb%2Ccs%2Cgit%2Cgithubactions&perline=16&theme=light" alt="Python, PyTorch, TensorFlow, OpenCV, PostgreSQL, FastAPI, Docker, Linux, TypeScript, JavaScript, React, Node.js, MongoDB, C#, Git, GitHub Actions" width="100%"></picture>
 </p>
 
 <p><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/sec-activity-dark.svg"><img src="./assets/sec-activity-light.svg" alt="Activity" width="100%"></picture></p>
