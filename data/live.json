@@ -1,14 +1,14 @@
 {
   "seed": false,
-  "updated": "2026-12-10T15:23:40Z",
+  "updated": "2026-12-11T16:24:58Z",
   "followers": 5,
   "public_repos": 16,
   "stars": 4,
   "pull_requests": 1,
-  "commits_12mo": 101,
-  "contributions_year": 176,
-  "best_streak": 7,
-  "current_streak": 7,
+  "commits_12mo": 114,
+  "contributions_year": 189,
+  "best_streak": 8,
+  "current_streak": 8,
   "days": {
     "2025-12-29": 2,
     "2025-12-30": 3,
@@ -57,11 +57,12 @@
     "2026-12-07": 1,
     "2026-12-08": 1,
     "2026-12-09": 5,
-    "2026-12-10": 7
+    "2026-12-10": 7,
+    "2026-12-11": 13
   },
   "repo_stars": {
-    "airmouse-triview": 0,
     "paperScout": 0,
+    "airmouse-triview": 0,
     "dockerContainer": 0,
     "Crop-Yield-Prediction": 0,
     "Solidworks_Automation": 0,
@@ -85,7 +86,7 @@
     [
       "Python",
       "#3572A5",
-      1123625
+      1188103
     ],
     [
       "JavaScript",
@@ -93,14 +94,14 @@
       126396
     ],
     [
+      "Shell",
+      "#89e051",
+      55296
+    ],
+    [
       "C#",
       "#7355dd",
       51894
-    ],
-    [
-      "Shell",
-      "#89e051",
-      47801
     ],
     [
       "CSS",
@@ -110,7 +111,7 @@
     [
       "Makefile",
       "#427819",
-      13543
+      14013
     ],
     [
       "HTML",
@@ -119,6 +120,22 @@
     ]
   ],
   "recent_commits": [
+    [
+      "paperScout",
+      "docs: README search image section; drop test counts"
+    ],
+    [
+      "paperScout",
+      "eval: day8_eval.py reads the pinned /v1 API"
+    ],
+    [
+      "paperScout",
+      "docs: README quickstart, demo numbers, known limits"
+    ],
+    [
+      "paperScout",
+      "eval: make eval and --fail-on-regression"
+    ],
     [
       "airmouse-triview",
       "v4: heat map switch from the GCS, layout reuse"
@@ -134,23 +151,7 @@
     [
       "airmouse-triview",
       "Add v2: heat-map prompt, health channel and dashboard"
-    ],
-    [
-      "paperScout",
-      "docs(readme): Mermaid visuals - paper lifecycle, weekly corpus growth\u2026"
-    ],
-    [
-      "paperScout",
-      "docs: gold layer - rebuilt by scripts/gold_build.sh, trending terms w\u2026"
-    ],
-    [
-      "paperScout",
-      "feat(gold): trending terms by log-odds z on comparable 14-day windows\u2026"
-    ],
-    [
-      "paperScout",
-      "feat(eval): graded pool covers the 100 P2-5 queries (130 total, provi\u2026"
     ]
   ],
-  "now_repo": "airmouse-triview"
+  "now_repo": "paperScout"
 }
