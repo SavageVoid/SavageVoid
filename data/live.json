@@ -1,14 +1,14 @@
 {
   "seed": false,
-  "updated": "2026-12-11T16:24:58Z",
-  "followers": 5,
-  "public_repos": 16,
+  "updated": "2026-12-12T15:36:37Z",
+  "followers": 6,
+  "public_repos": 17,
   "stars": 4,
   "pull_requests": 1,
-  "commits_12mo": 114,
-  "contributions_year": 189,
-  "best_streak": 8,
-  "current_streak": 8,
+  "commits_12mo": 123,
+  "contributions_year": 199,
+  "best_streak": 9,
+  "current_streak": 9,
   "days": {
     "2025-12-29": 2,
     "2025-12-30": 3,
@@ -58,9 +58,11 @@
     "2026-12-08": 1,
     "2026-12-09": 5,
     "2026-12-10": 7,
-    "2026-12-11": 13
+    "2026-12-11": 13,
+    "2026-12-12": 10
   },
   "repo_stars": {
+    "sailScout": 0,
     "paperScout": 0,
     "airmouse-triview": 0,
     "dockerContainer": 0,
@@ -86,7 +88,7 @@
     [
       "Python",
       "#3572A5",
-      1188103
+      1213747
     ],
     [
       "JavaScript",
@@ -111,7 +113,7 @@
     [
       "Makefile",
       "#427819",
-      14013
+      14639
     ],
     [
       "HTML",
@@ -120,6 +122,22 @@
     ]
   ],
   "recent_commits": [
+    [
+      "sailScout",
+      "feat(retrieval): DocPulse client and contract test"
+    ],
+    [
+      "sailScout",
+      "docs: ADR-001 findings, rejected options and openai 3.68.0"
+    ],
+    [
+      "sailScout",
+      "docs: ADR-001 pinning rules and Phase 1 versions"
+    ],
+    [
+      "sailScout",
+      "ci: lint and test workflow with pinned actions"
+    ],
     [
       "paperScout",
       "docs: README search image section; drop test counts"
@@ -135,23 +153,7 @@
     [
       "paperScout",
       "eval: make eval and --fail-on-regression"
-    ],
-    [
-      "airmouse-triview",
-      "v4: heat map switch from the GCS, layout reuse"
-    ],
-    [
-      "airmouse-triview",
-      "Add README, dashboard screenshot and maze navigation research"
-    ],
-    [
-      "airmouse-triview",
-      "Add v3: live 2D lidar map"
-    ],
-    [
-      "airmouse-triview",
-      "Add v2: heat-map prompt, health channel and dashboard"
     ]
   ],
-  "now_repo": "paperScout"
+  "now_repo": "sailScout"
 }
