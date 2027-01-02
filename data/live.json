@@ -1,14 +1,14 @@
 {
   "seed": false,
-  "updated": "2027-01-01T08:18:27Z",
+  "updated": "2027-01-02T07:44:42Z",
   "followers": 6,
-  "public_repos": 17,
+  "public_repos": 18,
   "stars": 4,
   "pull_requests": 6,
-  "commits_12mo": 142,
-  "contributions_year": 0,
+  "commits_12mo": 166,
+  "contributions_year": 181,
   "best_streak": 11,
-  "current_streak": 5,
+  "current_streak": 7,
   "days": {
     "2026-02-04": 2,
     "2026-02-11": 1,
@@ -56,20 +56,24 @@
     "2026-12-08": 1,
     "2026-12-09": 5,
     "2026-12-10": 7,
-    "2026-12-11": 13,
+    "2026-12-11": 16,
     "2026-12-12": 10,
     "2026-12-13": 12,
     "2026-12-14": 16,
-    "2026-12-18": 2,
+    "2026-12-17": 3,
+    "2026-12-18": 7,
     "2026-12-24": 108,
     "2026-12-25": 171,
     "2026-12-27": 66,
     "2026-12-28": 48,
     "2026-12-29": 140,
     "2026-12-30": 62,
-    "2026-12-31": 23
+    "2026-12-31": 23,
+    "2027-01-01": 80,
+    "2027-01-02": 101
   },
   "repo_stars": {
+    "anchorage": 0,
     "sailScout": 0,
     "paperScout": 0,
     "airmouse-triview": 0,
@@ -101,12 +105,12 @@
     [
       "JavaScript",
       "#f1e05a",
-      126396
+      166484
     ],
     [
       "Shell",
       "#89e051",
-      55296
+      63339
     ],
     [
       "C#",
@@ -116,7 +120,7 @@
     [
       "CSS",
       "#663399",
-      26592
+      37209
     ],
     [
       "Makefile",
@@ -126,10 +130,26 @@
     [
       "HTML",
       "#e34c26",
-      8110
+      8651
     ]
   ],
   "recent_commits": [
+    [
+      "anchorage",
+      "Retake screenshots on 1.0.1, document the load and outage tests, drop\u2026"
+    ],
+    [
+      "anchorage",
+      "Unstack the status-code panel; only show live HTTP codes in chaos status"
+    ],
+    [
+      "anchorage",
+      "Add k6 load test that records how the HPA scales"
+    ],
+    [
+      "anchorage",
+      "Add CI: tests, web build, kubeconform, shellcheck, image build and Tr\u2026"
+    ],
     [
       "sailScout",
       "feat(retrieval): DocPulse client and contract test"
@@ -145,23 +165,7 @@
     [
       "sailScout",
       "ci: lint and test workflow with pinned actions"
-    ],
-    [
-      "paperScout",
-      "docs: README search image section; drop test counts"
-    ],
-    [
-      "paperScout",
-      "eval: day8_eval.py reads the pinned /v1 API"
-    ],
-    [
-      "paperScout",
-      "docs: README quickstart, demo numbers, known limits"
-    ],
-    [
-      "paperScout",
-      "eval: make eval and --fail-on-regression"
     ]
   ],
-  "now_repo": "sailScout"
+  "now_repo": "anchorage"
 }
